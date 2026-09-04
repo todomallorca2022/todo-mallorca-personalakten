@@ -14,6 +14,7 @@ tools:
   - wissen_speichern
   - abwesenheiten_lesen
   - kima_logs_lesen
+  - leads_zaehlen
 verboten:
   - urlaub_genehmigen
   - mail_senden
