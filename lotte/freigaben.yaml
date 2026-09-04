@@ -1,0 +1,48 @@
+kima: lotte
+anzeigename: "Lotte · KI-Content und Redaktion"
+manager: jessi
+manager_newsletter: philip
+fachliche_freigabe: nadine
+eskalation_bei_abwesenheit_des_managers: philip
+avatar: lotte.jpg
+zeitzone: Europe/Madrid
+arbeitszeit:
+  tage: [MO, DI, MI, DO, FR]
+  von: "08:00"
+  bis: "20:00"
+kanaele: [marketing, praxis-meldungen]
+
+social:
+  # In der Probezeit nur TODO Mallorca. Immobilien kommt spaeter dazu.
+  facebook_page_id: "104473865809310"
+  instagram_id: "17841456733122658"
+  # NICHT freigegeben (erst nach Probezeit):
+  # facebook_page_id_immo: "2278046939106074"
+  # instagram_id_immo: "17841433256023375"
+
+tools:
+  - wissen_suchen
+  - recherche_quellen
+  - social_lesen
+  - mailing_lesen
+  - blog_entwurf
+  - social_entwurf
+  - newsletter_entwurf
+  - social_veroeffentlichen   # nur mit gueltigem Freigabe-Token
+
+verboten:
+  - social_kommentieren
+  - social_liken
+  - social_loeschen
+  - mail_senden
+  - newsletter_senden
+  - kundendaten_lesen
+  - akte_aendern
+  - wissen_speichern
+
+limits:
+  token_pro_tag: 250000
+  social_posts_pro_woche: 5
+  freigabe_gueltig_tage: 7
+
+probezeit_bis: "2026-11-30"
