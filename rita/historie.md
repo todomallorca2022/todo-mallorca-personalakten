@@ -44,3 +44,11 @@ keine Markdown-Tabellen.
 Merke fuer kuenftige KIMAs: Ein Tool muss BEIDES sein — in freigaben.yaml
 freigegeben UND in agent.py registriert. Fehlt die Registrierung, meldet der
 KIMA korrekt, dass er das Werkzeug nicht hat.
+
+## 2026-09-04 — Tagesbericht auf Ereignisse umgestellt
+Statt taeglichem Bericht meldet Rita nur noch, wenn etwas anliegt.
+Ausloeser: Rueckkehr in 7 Tagen bzw. morgen, Abwesenheitsbeginn in 3 Tagen,
+offene Urlaubsantraege, Fehler im KIMA-Log, endende Probezeit.
+Kein Modellaufruf mehr — die Meldung ist eine Liste geprueter Fakten.
+Schneller, billiger, keine Erfindungsgefahr.
+Rueckkehrdatum wird auf den naechsten Werktag gerundet.
