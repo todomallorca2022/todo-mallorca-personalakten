@@ -44,3 +44,12 @@ bereits eingeloestes Token.
 
 Odoo: neue Ausnahme SCHREIBEND in odoo.py. Freigegeben ist ausschliesslich
 mailing.mailing.create — kein write, kein Versand, nichts an Leads.
+
+## 2026-09-05 — Slack-Anbindung fertig
+Eigene Slack-App, Socket Mode, Kanal #marketing.
+Dienst slack_kima.py ist generisch: Aufruf mit dem KIMA-Namen, Token aus
+SLACK_APP_TOKEN_<NAME> und SLACK_BOT_TOKEN_<NAME>. Fuer Tom und Mika
+unveraendert nutzbar.
+Erster Dialog bestanden: korrekte Rollenbeschreibung, richtige Kanaele,
+Grenzen korrekt benannt, Arbeitszeit eingehalten.
+Offen: Trockenlauf.
