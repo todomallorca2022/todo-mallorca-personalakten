@@ -28,3 +28,19 @@ dazu, mit eigenem Slack-Kanal fuer Philip, Nadine und Lotte.
 Offen: keine Newsletter-Abonnentenliste vorhanden. Die bestehenden
 Mailinglisten sind kampagnenspezifisch. Newsletter-Empfaenger waehlt
 Philip beim Versand aus.
+
+## 2026-09-05 — Werkzeuge fertig
+Acht Tools gebaut und getestet:
+wissen_suchen, recherche_quellen, social_lesen, mailing_lesen,
+pipeline_stand, pipeline_eintragen, newsletter_entwurf/-struktur,
+social_veroeffentlichen.
+
+Freigabe-Mechanik: Ein Token bindet die Freigabe per SHA256-Hash an genau
+die geprüfte Fassung von Text und Bild. Neun Sperren getestet, alle greifen:
+Lotte kann sich nicht selbst freigeben (nur Philip und Jessi stehen in
+FREIGEBER), Nadine auch nicht; unbekanntes Token, falscher Kanal, falscher
+KIMA, nachtraegliche Text- oder Bildaenderung, Instagram ohne Bild,
+bereits eingeloestes Token.
+
+Odoo: neue Ausnahme SCHREIBEND in odoo.py. Freigegeben ist ausschliesslich
+mailing.mailing.create — kein write, kein Versand, nichts an Leads.

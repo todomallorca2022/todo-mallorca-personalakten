@@ -25,9 +25,10 @@ tools:
   - recherche_quellen
   - social_lesen
   - mailing_lesen
-  - blog_entwurf
-  - social_entwurf
   - newsletter_entwurf
+  - newsletter_struktur
+  - pipeline_stand
+  - pipeline_eintragen
   - social_veroeffentlichen   # nur mit gueltigem Freigabe-Token
 
 verboten:
