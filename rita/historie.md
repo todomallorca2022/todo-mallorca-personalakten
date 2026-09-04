@@ -27,3 +27,21 @@ Namens in den Prompt — bei mehreren Personen ein echtes Problem).
 Rita antwortet auch ohne Erwaehnung in Threads, in denen sie schon mitredet.
 Hinweis: nach systemctl restart dauert es ca. 50 Sekunden bis zur Erreichbarkeit.
 Schritte 1-5 des Bauplans abgeschlossen. Naechster Schritt: Schattenbetrieb.
+
+## 2026-09-04 — Verkaufsanalyse ergaenzt
+Tool verkaeufe_woche: zaehlt verkaufte Grundprodukte einer Woche (Fr 00:00 bis
+Do 24:00), nach Sparte, nur Zahlen und Umsaetze — keine Kundendaten.
+Ersetzt den urspruenglich geplanten Lead-Zaehler: "neu" heisst im Lead-Ordner
+"noch nicht verarbeitet", das taugt nicht fuer eine Wochenauswertung.
+Wichtiger Fund dabei: product.template-IDs aus der Odoo-Oberflaeche stimmen
+nicht mit product.product-IDs in Rechnungszeilen ueberein. 8 von 31 IDs zeigten
+auf falsche Produkte, ein Drittel des Umsatzes fehlte in der Auswertung.
+
+## 2026-09-04 — Verkaufsanalyse ergaenzt
+Tool verkaeufe_woche: zaehlt verkaufte Grundprodukte einer Woche (Fr 00:00 bis
+Do 24:00), nach Sparte, nur Zahlen und Umsaetze — keine Kundendaten.
+Ersetzt den urspruenglich geplanten Lead-Zaehler: "neu" heisst im Lead-Ordner
+"noch nicht verarbeitet", das taugt nicht fuer eine Wochenauswertung.
+Wichtiger Fund dabei: product.template-IDs aus der Odoo-Oberflaeche stimmen
+nicht mit product.product-IDs in Rechnungszeilen ueberein. 8 von 31 IDs zeigten
+auf falsche Produkte, ein Drittel des Umsatzes fehlte in der Auswertung.
