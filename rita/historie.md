@@ -37,11 +37,10 @@ Wichtiger Fund dabei: product.template-IDs aus der Odoo-Oberflaeche stimmen
 nicht mit product.product-IDs in Rechnungszeilen ueberein. 8 von 31 IDs zeigten
 auf falsche Produkte, ein Drittel des Umsatzes fehlte in der Auswertung.
 
-## 2026-09-04 — Verkaufsanalyse ergaenzt
-Tool verkaeufe_woche: zaehlt verkaufte Grundprodukte einer Woche (Fr 00:00 bis
-Do 24:00), nach Sparte, nur Zahlen und Umsaetze — keine Kundendaten.
-Ersetzt den urspruenglich geplanten Lead-Zaehler: "neu" heisst im Lead-Ordner
-"noch nicht verarbeitet", das taugt nicht fuer eine Wochenauswertung.
-Wichtiger Fund dabei: product.template-IDs aus der Odoo-Oberflaeche stimmen
-nicht mit product.product-IDs in Rechnungszeilen ueberein. 8 von 31 IDs zeigten
-auf falsche Produkte, ein Drittel des Umsatzes fehlte in der Auswertung.
+## 2026-09-04 — Wochenbericht Verkaeufe
+Freitags 13:00, Zeitraum Fr 00:00 bis Do 24:00. Sparten mit Anzahl und
+Nettoumsatz, Top 3 Einzelprodukte. Ausgabe als Codeblock — Slack rendert
+keine Markdown-Tabellen.
+Merke fuer kuenftige KIMAs: Ein Tool muss BEIDES sein — in freigaben.yaml
+freigegeben UND in agent.py registriert. Fehlt die Registrierung, meldet der
+KIMA korrekt, dass er das Werkzeug nicht hat.
