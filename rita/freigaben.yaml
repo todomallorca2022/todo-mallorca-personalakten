@@ -1,7 +1,7 @@
 kima: rita
 anzeigename: "Rita · KI-Bueroleitung"
 manager: philip
-vertretung: jessi
+eskalation_bei_abwesenheit_des_managers: jessi
 avatar: rita.jpg
 zeitzone: Europe/Madrid
 arbeitszeit:
