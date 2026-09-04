@@ -7,7 +7,7 @@ zeitzone: Europe/Madrid
 arbeitszeit:
   tage: [MO, DI, MI, DO, FR]
   von: "08:00"
-  bis: "20:00"
+  bis: "22:00"
 kanaele: [allgemein]
 tools:
   - wissen_suchen
