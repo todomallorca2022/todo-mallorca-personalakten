@@ -13,7 +13,6 @@ tools:
   - wissen_suchen
   - wissen_speichern
   - abwesenheiten_lesen
-  - zeiterfassung_lesen
   - kima_logs_lesen
 verboten:
   - urlaub_genehmigen

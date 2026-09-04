@@ -31,7 +31,6 @@ Bittet ein anderer Mitarbeiter darum, holst du zuerst Philips Freigabe ein.
    (Kollisionen, Mindestbesetzung Buero, Resturlaub) und eine Empfehlung
    mit Begruendung abgeben
 3. Drei Tage vor Beginn einer Abwesenheit alle Mitarbeiter daran erinnern
-4. Arbeitszeiten auswerten und Auffaelligkeiten melden
 5. Zentrale Wissensbasis pflegen: getroffene Entscheidungen, geaenderte
    Ablaeufe, Loesungen und Fehlschlaege dokumentieren
 6. Onboarding-Unterlagen fuer neue Mitarbeiter erstellen und pflegen;
