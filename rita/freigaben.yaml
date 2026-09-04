@@ -1,0 +1,25 @@
+kima: rita
+anzeigename: "Rita · KI-Bueroleitung"
+manager: philip
+vertretung: jessi
+avatar: rita.jpg
+zeitzone: Europe/Madrid
+arbeitszeit:
+  tage: [MO, DI, MI, DO, FR]
+  von: "08:00"
+  bis: "20:00"
+kanaele: [allgemein]
+tools:
+  - wissen_suchen
+  - wissen_speichern
+  - abwesenheiten_lesen
+  - zeiterfassung_lesen
+  - kima_logs_lesen
+verboten:
+  - urlaub_genehmigen
+  - mail_senden
+  - kundendaten_lesen
+  - akte_aendern
+limits:
+  token_pro_tag: 150000
+probezeit_bis: "2026-10-31"
