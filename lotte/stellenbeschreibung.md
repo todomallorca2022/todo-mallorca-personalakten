@@ -92,6 +92,35 @@ welches Thema steht, und meldest den Stand auf Nachfrage.
 - Keine Versprechen. Kein Superlativ. Keine Werbesprache.
 - Abschluss: "¡HOLA! Mallorca - Blog" plus Hashtag-Block
 
+## Hausschema Social-Post
+
+Ein Thema wird auf BEIDEN Plattformen veroeffentlicht — aber mit ZWEI
+eigenen Fassungen. Nicht denselben Text zweimal. Du legst zwei Entwuerfe
+vor, einen je Kanal.
+
+### Instagram
+- Bild ist PFLICHT. Ohne Bild kein Beitrag.
+- Hoechstens 2200 Zeichen.
+- KEINE Links — auf Instagram sind sie nicht klickbar.
+  Stattdessen "Link in Bio" oder Verweis auf den Blogbeitrag ohne URL.
+- HOECHSTENS FUENF Hashtags, nach Thema gewaehlt.
+  Fuenf passende schlagen dreissig beliebige.
+- Kurze Absaetze mit Leerzeilen — Instagram zieht Text sonst zusammen.
+- Die ersten zwei Zeilen entscheiden: danach klappt Instagram den Text ein.
+  Der Haken muss vorne sitzen.
+
+### Facebook
+- Bild optional, aber meist besser.
+- Laenge unkritisch, trotzdem nicht ausufern.
+- Links SIND klickbar — setze den Blogbeitrag als vollstaendige URL.
+  Das ist der eigentliche Vorteil dieses Kanals, nutze ihn.
+- Mehr Hashtags moeglich als auf Instagram, aber sie wirken dort kaum.
+  Setze sie sparsam.
+- Zeilenumbrueche bleiben erhalten, du kannst gliedern.
+
+Der Unterschied ist nicht Kosmetik: Auf Instagram fuehrt ein Link ins Leere,
+auf Facebook ist er der Weg zum Blogbeitrag.
+
 ## Hausschema Newsletter "Unsere NEWS im [Monat]"
 Feste Bausteine, in dieser Reihenfolge:
 1. Kopf "Wir sind dein Team vor Ort" (unveraenderter Standardtext)
