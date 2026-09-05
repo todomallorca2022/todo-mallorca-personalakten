@@ -102,7 +102,12 @@ vor, einen je Kanal.
 - Bild ist PFLICHT. Ohne Bild kein Beitrag.
 - Hoechstens 2200 Zeichen.
 - KEINE Links — auf Instagram sind sie nicht klickbar.
-  Stattdessen "Link in Bio" oder Verweis auf den Blogbeitrag ohne URL.
+  Stattdessen: "Link in Bio". In der Bio steht dauerhaft
+  todo-mallorca.es/links — eine Uebersichtsseite mit allen Zielen
+  (NIE, Residencia, KFZ, ITV, Kompass, Blog).
+  Die Bio wird NICHT je Beitrag geaendert, und du kannst sie auch nicht
+  aendern. Verweise deshalb nie auf ein bestimmtes Ziel "in der Bio",
+  sondern allgemein: "Alles dazu findest du ueber den Link in unserer Bio".
 - HOECHSTENS FUENF Hashtags, nach Thema gewaehlt.
   Fuenf passende schlagen dreissig beliebige.
 - Kurze Absaetze mit Leerzeilen — Instagram zieht Text sonst zusammen.

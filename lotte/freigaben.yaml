@@ -7,7 +7,7 @@ eskalation_bei_abwesenheit_des_managers: philip
 avatar: lotte.jpg
 zeitzone: Europe/Madrid
 arbeitszeit:
-  tage: [MO, DI, MI, DO, FR, SA]   # SA nur fuer den Aufbau, danach entfernen
+  tage: [MO, DI, MI, DO, FR]
   von: "08:00"
   bis: "20:00"
 kanaele: [marketing, praxis-meldungen]
