@@ -52,3 +52,15 @@ offene Urlaubsantraege, Fehler im KIMA-Log, endende Probezeit.
 Kein Modellaufruf mehr — die Meldung ist eine Liste geprueter Fakten.
 Schneller, billiger, keine Erfindungsgefahr.
 Rueckkehrdatum wird auf den naechsten Werktag gerundet.
+
+## 2026-09-05 — Stellenbeschreibung abgeglichen
+Zwei Fehler behoben, die beim Erstellen der Dokumentfassung auffielen:
+
+1. Abschnitt "Ansprache von Vorgaengen" entfernt. Er regelte den Zugriff ueber
+   Lead-Nummer oder Kundenname — Rita hat aber ausdruecklich KEINEN Zugriff auf
+   Kundenvorgaenge. Der Abschnitt widersprach ihrer eigenen Verbotsliste. Er
+   stammte aus der Uebernahme der Querschnittsregeln in alle Akten; fuer Tom
+   und Mika bleibt er richtig.
+2. Wochenbericht Verkaeufe als Aufgabe 10 ergaenzt — er lief freitags 13:00,
+   war aber in der Stellenbeschreibung nicht dokumentiert. Nummerierungsluecke
+   (3 -> 5) geschlossen, entstanden durch das Streichen von zeiterfassung_lesen.
