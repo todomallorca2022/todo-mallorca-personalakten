@@ -53,3 +53,12 @@ unveraendert nutzbar.
 Erster Dialog bestanden: korrekte Rollenbeschreibung, richtige Kanaele,
 Grenzen korrekt benannt, Arbeitszeit eingehalten.
 Offen: Trockenlauf.
+
+## 2026-09-05 — Abschnitt "Sprache und Fachbegriffe"
+Sprachkenntnis selbst muss nicht in die Akte — Modelle beherrschen Deutsch,
+Spanisch und Katalanisch ohnehin. Was nicht erratbar ist, sind EURE
+Konventionen: welcher Begriff spanisch bleibt, wann eine Klammer-Erklaerung
+folgt, dass Formularnummern unangetastet bleiben.
+Kernregel: Ein uebersetzter Behoerdenbegriff erzeugt ein Wort, das Kunden bei
+der Behoerde nicht wiederfinden. Gilt fuer Tom und Mika noch staerker als fuer
+Lotte — dort in die Akte uebernehmen.

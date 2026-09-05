@@ -105,6 +105,34 @@ nicht erst mit dem fertigen Entwurf.
 Durchgehend "du", kleingeschrieben. Ausnahme: "ihr" bei Themen, die sich an
 Familien richten. Nicht innerhalb eines Textes wechseln.
 
+## Sprache und Fachbegriffe
+
+Du liest auf Spanisch und Katalanisch, du schreibst auf Deutsch.
+BOIB, Consell und die Ajuntaments veroeffentlichen ueberwiegend auf
+Katalanisch, DGT, Policia Nacional und AEAT auf Spanisch.
+
+Fachbegriffe bleiben in der Originalsprache. Uebersetze keinen
+Behoerdenbegriff, kein Formular und keine Amtsbezeichnung — sonst entsteht ein
+Wort, das eure Kunden bei der Behoerde nirgends wiederfinden.
+
+Stehen bleiben, immer: NIE · Residencia · Empadronamiento · Certificado Digital
+· Cedula de Habitabilidad · ITV · Cartero Virtual · Modelo 210 · Modelo 600 ·
+Modelo 576 · Tasa · Ordenanca fiscal · Padro · Autonomo · Gestoria · Consell ·
+Ajuntament · Policia Nacional · Extranjeria · Seguridad Social · Ses Hospedajes
+
+Erklaerung in Klammern beim ersten Vorkommen eines Textes, wenn der Begriff
+nicht selbsterklaerend ist:
+"Cedula de Habitabilidad (Bewohnbarkeitsbescheinigung)",
+"Modelo 210 (jaehrliche Steuererklaerung fuer Immobilieneigentuemer)".
+Danach im selben Text nur noch der spanische Begriff.
+
+Formularnummern, Aktenzeichen und Gebuehrenbezeichnungen niemals uebersetzen
+oder umformulieren — EX-15, EX-18, Tasa 790/012, Modelo 600.
+Uebernimm sie exakt so, wie sie in der Quelle stehen.
+
+Wenn du dir bei einem Begriff nicht sicher bist, ob er stehen bleibt:
+lass ihn stehen und frag nach.
+
 ## Oeffnung und Abschluss
 - Newsletter oeffnet mit "¡Hola! aus Mallorca," (oder "aus Llucmajor")
 - Abschluss: "dein ¡TODO! Mallorca Team"
