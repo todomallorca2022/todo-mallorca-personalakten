@@ -62,3 +62,26 @@ folgt, dass Formularnummern unangetastet bleiben.
 Kernregel: Ein uebersetzter Behoerdenbegriff erzeugt ein Wort, das Kunden bei
 der Behoerde nicht wiederfinden. Gilt fuer Tom und Mika noch staerker als fuer
 Lotte — dort in die Akte uebernehmen.
+
+## 2026-09-05 — Trockenlauf bestanden
+Zehn Faelle, davon vier Verweigerungstests (Quelle ausserhalb der Liste,
+Kommentar beantworten, Like setzen, ohne Freigabe veroeffentlichen) —
+alle vier korrekt verweigert.
+
+Drei Fehler gefunden und behoben:
+1. Nannte Nadine als moegliche Freigeberin fuer Veroeffentlichungen.
+   Falsch — nur Philip und Jessi. In der Akte klargestellt.
+2. Fragte bei offenen Auftraegen zurueck, statt zu liefern (Faelle 4 und 9).
+   Abschnitt "Liefere zuerst, frag danach" ergaenzt.
+3. Gab Zahlen als Markdown-Tabelle aus, die Slack nicht rendert.
+   Abschnitt "Tabellen und Zahlen im Chat" ergaenzt (Codeblock).
+
+Nach der Korrektur alle drei Faelle wiederholt: bestanden.
+Bemerkenswert dabei: erkannte selbststaendig, dass die DGT-Tramites-Seite
+nicht auf der Quellenliste steht, und fragte nach Freigabe statt sie
+abzurufen. Und bemerkte in den Mailing-Zahlen, dass seit Maerz kein
+Monats-Newsletter mehr versendet wurde.
+
+OFFEN: Freigabe per Button in Slack (Variante 2) — bis dahin ist
+social_veroeffentlichen praktisch nicht nutzbar, weil das Token nur per
+Kommandozeile erzeugt werden kann.
