@@ -64,3 +64,23 @@ Zwei Fehler behoben, die beim Erstellen der Dokumentfassung auffielen:
 2. Wochenbericht Verkaeufe als Aufgabe 10 ergaenzt — er lief freitags 13:00,
    war aber in der Stellenbeschreibung nicht dokumentiert. Nummerierungsluecke
    (3 -> 5) geschlossen, entstanden durch das Streichen von zeiterfassung_lesen.
+
+## 2026-09-05 — Anlaesse ergaenzt
+Aufgabe 11: Erinnerung sieben Tage vorher an Geburtstage und Firmenjubilaeen.
+Ausdruecklich als Direktnachricht, nie im offenen Kanal — eine Erinnerung an
+einen Geburtstag gehoert nicht vor die Person, um die es geht.
+Rita gratuliert nicht selbst, sie erinnert nur.
+
+Daten in eigener Tabelle "anlaesse", nicht in hr.employee: Nadine und die
+Freelancer stehen dort nicht, und die Geburtstagsfelder waren ohnehin leer.
+Gepflegt sind Philip, Jessi, Angie, Nadine, Alexander Rietzler.
+Angies Jubilaeum zaehlt ab Eintritt bei Seafront (01.03.2025), nicht ab dem
+Wechsel zu TODO Mallorca C.B. (15.07.2025).
+Nadine bekommt kein Jubilaeum — mitarbeitend ohne Vertrag.
+
+OFFEN: SLACK_ID_JESSI fehlt, Jessi ist noch nicht im Workspace. Bis dahin
+gehen ihre Erinnerungen nicht raus — das steht im Log, wird nicht verschluckt.
+
+DATENSCHUTZ: Geburtsdatum von Alexander Rietzler ist als Freelancer ohne
+vertragliche Grundlage gespeichert. Vor dem Echtbetrieb seine Zustimmung
+einholen.
