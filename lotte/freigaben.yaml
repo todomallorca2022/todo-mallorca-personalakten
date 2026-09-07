@@ -24,6 +24,7 @@ tools:
   - wissen_suchen
   - recherche_quellen
   - blog_suchen
+  - wissen_speichern
   - quellen_liste
   - social_lesen
   - mailing_lesen
@@ -42,7 +43,6 @@ verboten:
   - newsletter_senden
   - kundendaten_lesen
   - akte_aendern
-  - wissen_speichern
 
 limits:
   token_pro_tag: 250000
