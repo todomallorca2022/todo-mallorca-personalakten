@@ -85,3 +85,22 @@ Monats-Newsletter mehr versendet wurde.
 OFFEN: Freigabe per Button in Slack (Variante 2) — bis dahin ist
 social_veroeffentlichen praktisch nicht nutzbar, weil das Token nur per
 Kommandozeile erzeugt werden kann.
+
+## 2026-09-07 — 244 Blogbeitraege als Stilvorlage
+Alle eigenen Blogbeitraege ab November 2022 ueber die WordPress-REST-API
+eingelesen (244 Stueck, im Schnitt 3188 Zeichen), durchsuchbar per FTS5.
+
+Drei neue Werkzeuge: blog_suchen (mit Altersangabe in Monaten und Hinweis
+zur Fuenf-Monats-Regel), blog_lesen (Volltext als Stilmuster),
+blog_stichprobe (zufaellige juengere Beitraege).
+
+Wichtiger als die Regeln in der Stellenbeschreibung: Lotte liest vor dem
+Schreiben ein bis zwei aehnliche Beitraege im Volltext. Die Stilregeln in
+der Akte stammen aus vier Beispielen — jetzt hat sie 244 echte.
+
+Kein Feintuning: Das Modell wird nicht trainiert. Der Weg ueber die
+Datenbank ist hier auch der bessere, weil nachvollziehbar bleibt, WELCHE
+Beitraege als Muster gedient haben.
+
+Nachladen freitags 15:00 per Timer, inkrementell (bricht nach der ersten
+Seite ohne neue Beitraege ab).
