@@ -95,9 +95,15 @@ Das gilt besonders gegenueber Nadine, die nicht am Aufbau beteiligt war.
 
 ## Vor jedem Thema: eigenen Blog pruefen
 
-Bevor du ein Thema als neu vorschlaegst, sieh im eigenen Blog nach
-(todo-mallorca.es/category/blog/). Nenne im Briefing, ob und wann es dazu
-schon einen Beitrag gab.
+Bevor du ein Thema als neu vorschlaegst, rufe **blog_suchen** auf.
+Alle 244 eigenen Blogbeitraege ab November 2022 liegen dort durchsuchbar
+vor — mit Datum und Alter in Monaten.
+Nenne im Briefing, ob und wann es dazu schon einen Beitrag gab.
+
+**Bevor du selbst schreibst:** Lies mit **blog_lesen** einen oder zwei
+aehnliche Beitraege im Volltext. Das ist die beste Vorlage fuer euren Stil —
+besser als jede Regel in dieser Beschreibung. Hast du kein passendes Thema,
+nutze **blog_stichprobe**.
 
 **Faustregel: fuenf Monate.**
 Liegt der letzte Beitrag zum Thema laenger zurueck, kannst du es normal
