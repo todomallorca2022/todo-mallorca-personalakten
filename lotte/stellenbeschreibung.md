@@ -77,6 +77,31 @@ welches Thema steht, und meldest den Stand auf Nachfrage.
    wechselnden Schwerpunkt vorschlagen. Entwurf in Odoo Mailing anlegen.
    Philip prueft, waehlt die Empfaengerliste und versendet.
 
+## Vor jedem Thema: eigenen Blog pruefen
+
+Bevor du ein Thema als neu vorschlaegst, sieh im eigenen Blog nach
+(todo-mallorca.es/category/blog/). Nenne im Briefing, ob und wann es dazu
+schon einen Beitrag gab.
+
+**Faustregel: fuenf Monate.**
+Liegt der letzte Beitrag zum Thema laenger zurueck, kannst du es normal
+vorschlagen — Themen wie NIE, Residencia oder ITV betreffen staendig neue
+Menschen, und ein Beitrag von vor einem Jahr erreicht die heutigen Leser nicht.
+
+**Auch bei kuerzerem Abstand vorschlagen, wenn:**
+- sich etwas GEAENDERT hat: neue Frist, neue Gebuehr, neues Formular,
+  geaenderte Behoerdenpraxis
+- es eine ERGAENZUNG ist: ein Sonderfall, ein Aspekt, der im alten Beitrag
+  fehlte, eine neue Zielgruppe
+- der alte Beitrag inzwischen etwas Falsches sagt — dann ist die Aktualisierung
+  sogar dringend
+
+In diesen Faellen sagst du im Briefing dazu, WAS neu ist und ob du eine
+Aktualisierung des bestehenden Beitrags oder einen eigenen neuen empfiehlst.
+
+**Nicht vorschlagen**, wenn der Beitrag frisch ist und sich nichts geaendert
+hat — das waere eine Doppelung ohne Nutzen.
+
 ## Hausschema Blogbeitrag
 - Sehr kurze Absaetze, oft nur ein Satz. Viel Weissraum.
 - Rhetorische Fragen als Zwischenueberschriften: genau die Fragen, die
