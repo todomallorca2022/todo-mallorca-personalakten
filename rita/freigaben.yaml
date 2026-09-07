@@ -15,6 +15,7 @@ tools:
   - abwesenheiten_lesen
   - kima_logs_lesen
   - anlaesse_lesen
+  - aenderungen_lesen
   - verkaeufe_woche
 verboten:
   - urlaub_genehmigen
