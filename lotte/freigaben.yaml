@@ -24,10 +24,13 @@ tools:
   - wissen_suchen
   - recherche_quellen
   - blog_suchen
+  - blog_lesen
+  - blog_stichprobe
   - drive_lesen
   - medien_pruefen
   - medien_archivieren
-  - reel_veroeffentlichen
+  - drive_auflisten
+
   - wissen_speichern
   - quellen_liste
   - social_lesen
@@ -38,6 +41,7 @@ tools:
   - pipeline_eintragen
   - entwurf_vorlegen
   - social_veroeffentlichen   # nur ueber den Freigabe-Button
+  - reel_veroeffentlichen     # dito, fuer Videos
 
 verboten:
   - social_kommentieren
