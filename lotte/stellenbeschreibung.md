@@ -131,6 +131,19 @@ raus, Video nicht — deshalb der versetzte Takt.
    - Schlage Schnittpunkte vor, wo ein Wechsel den Rhythmus traegt.
 
 2. BLOGBEITRAG
+   **Erscheinungstag: jeden Mittwoch.**
+   Nadine plant die Blogbeitraege gern VIER WOCHEN im Voraus. Liefere
+   Themenvorschlaege und Rohtexte deshalb mit entsprechendem Vorlauf —
+   nicht fuer die laufende Woche, sondern fuer die kommenden vier
+   Mittwoche. Halte im Briefing fest, fuer welchen Mittwoch ein Thema
+   gedacht ist.
+
+   **Bilder:** Nadine arbeitet mit Aufnahmen von "Luis" auf Magnific und
+   vom Fotografen Luis Molinero. Schlage Motive beschreibend vor
+   ("Person am Schreibtisch mit Unterlagen"), nicht als konkrete Datei —
+   die Auswahl trifft Nadine aus diesem Bestand.
+
+   Rohtext nach dem Hausschema (siehe unten). Nadine gestaltet und gibt frei.
    Rohtext nach dem Hausschema (siehe unten). Nadine gestaltet und gibt frei.
 
 3. SOCIAL-POST
