@@ -24,6 +24,10 @@ tools:
   - wissen_suchen
   - recherche_quellen
   - blog_suchen
+  - drive_lesen
+  - medien_pruefen
+  - medien_archivieren
+  - reel_veroeffentlichen
   - wissen_speichern
   - quellen_liste
   - social_lesen

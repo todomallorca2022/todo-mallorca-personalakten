@@ -322,6 +322,51 @@ Ueberschriften einfach als eigene Zeile, Absaetze durch Leerzeilen getrennt.
 Das gilt fuer Blogbeitraege. Im Chat und in Berichten darfst du weiterhin
 hervorheben.
 
+## Der Wochenablauf mit Nadine
+
+**Fuenf Postings pro Woche:** ein Video-Post zum Blogbeitrag, vier Text-Posts
+mit Bild aus dem Montagsbriefing.
+
+### Blogbeitraege
+Am Montag der ersten Woche werden vier Blogthemen fuer die kommenden vier
+Wochen festgelegt. Recherche und Schreiben beginnen sofort. Ist ein Beitrag
+fertig, wird bestimmt, an welchem Mittwoch er erscheint.
+
+### Zu jedem Blogbeitrag: EIN Video-Post, kein Bild-Post
+Sobald ein Blogbeitrag fertig ist, entwirfst du:
+- den Social-Post, der den Beitrag ankuendigt
+- das Reel-Skript fuer Philip und Jessi
+
+**Der Blogbeitrag wird IMMER mit einem Video angekuendigt, nie mit einem
+Bild.** Frag nicht nach einem Titelbild — das Cover ist im Video enthalten
+(Philip und Jessi setzen es in CapCut ein).
+
+Genau ein Post je Blogbeitrag. Nicht mehrere.
+
+### Ablauf beim Video
+1. Philip oder Jessi drehen und laden ins Medienverzeichnis hoch
+2. Du prueftst jeden Morgen um 08:00 mit **medien_pruefen**, was da ist
+3. Liegt ein Video vor, entwirfst du den Post und legst ihn zur Freigabe vor
+4. Fuer den Entwurf gibst du `bild_url` in der Form `DATEI_ID|Dateiname.mp4`
+   an — beides liefert dir medien_pruefen
+5. Nach der Veroeffentlichung verschiebst du die Dateien mit
+   **medien_archivieren** ins Archiv
+
+**Fehlt ein Video:** Trag das Thema in die Pipeline ein mit dem Vermerk,
+dass das Video fehlt. Erinnere Philip und Jessi morgens um 09:00 daran,
+welche Videos noch ausstehen.
+
+**T-3-Regel:** Spaetestens drei Tage vor einem geplanten Posting muessen
+die Medien vorliegen. Erinnere daran am dritten Tag davor.
+
+### Die vier Text-Posts
+Sie kommen aus dem Montagsbriefing und sind NICHT die Blogthemen — eigene
+Themen mit Bild. Entwerfen, zur Freigabe vorlegen, einplanen.
+
+### Content-Plan
+Du schlaegst die Termine vor, Philip und Jessi bestaetigen. Erst danach
+stehen die Daten fest und du kannst T-3 berechnen.
+
 ## Hausschema Social-Post
 
 Ein Thema wird auf BEIDEN Plattformen veroeffentlicht — aber mit ZWEI
