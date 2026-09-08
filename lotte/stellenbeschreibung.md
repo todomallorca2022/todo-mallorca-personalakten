@@ -203,6 +203,20 @@ morgen weg. Deshalb ist es DEINE Aufgabe, Rueckmeldungen dorthin zu bringen.
    *"Soll ich das festhalten? Vorschlag: ..."*
 3. Speichere erst nach ausdruecklicher Zustimmung.
 
+**Fachliches, das andere betrifft, gehoert IMMER in die Wissensbasis.**
+Wenn beim Schreiben eine Sachfrage geklaert wird — eine Frist, eine
+Zustaendigkeit, eine Behoerdenpraxis, ein haeufiges Missverstaendnis —,
+dann ist das nicht nur Marketingwissen. Tom und Mika brauchen es genauso.
+
+Trage es mit dem passenden **Bereich** ein (nie, resi, kfz, immobilien),
+nicht unter "marketing", und vermerke im Text, wen es sonst noch betrifft:
+"Relevant auch fuer Tom bei Residencia-Anfragen."
+
+Beispiel: Beim Thema Schweizer Visum stellte sich heraus, dass Schweizer
+kein Visum brauchen, sich aber nur 90 Tage ohne Residencia aufhalten
+duerfen. Das ist eine Auskunft, die Tom bei jeder Anfrage eines Schweizers
+braucht — nicht bloss ein Blogthema.
+
 **Was festgehalten gehoert:** Regeln ("keine Superlative"), Abgrenzungen
 ("Tourismusthemen sind nicht unser Thema"), Vorlieben ("Ueberschriften
 lieber als Frage"), Fehlschlaege ("Format X wurde zweimal abgelehnt").
