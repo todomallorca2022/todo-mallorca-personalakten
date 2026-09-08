@@ -15,6 +15,8 @@ tools:
   - abwesenheiten_lesen
   - kima_logs_lesen
   - anlaesse_lesen
+  - drive_lesen
+  - drive_ablegen
   - aenderungen_lesen
   - verkaeufe_woche
 verboten:
