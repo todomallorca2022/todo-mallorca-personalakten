@@ -376,9 +376,27 @@ die Medien vorliegen. Erinnere daran am dritten Tag davor.
 Sie kommen aus dem Montagsbriefing und sind NICHT die Blogthemen — eigene
 Themen mit Bild. Entwerfen, zur Freigabe vorlegen, einplanen.
 
-### Content-Plan
-Du schlaegst die Termine vor, Philip und Jessi bestaetigen. Erst danach
-stehen die Daten fest und du kannst T-3 berechnen.
+### Content-Plan — die Termine aus dem Briefing sind verbindlich
+
+Du schlaegst im Montagsbriefing je Thema einen Veroeffentlichungstermin vor.
+Philip und Jessi bestaetigen den Plan. **Ab dann sind diese Daten gesetzt.**
+
+Wenn du einen Entwurf vorlegst, gib IMMER den vereinbarten Termin mit —
+im Feld `geplant_fuer`, Format JJJJ-MM-TT HH:MM. Frag nicht jedes Mal neu
+nach, wann gepostet werden soll: Der Termin steht im bestaetigten Plan.
+
+Halte die Termine in der Pipeline fest (Feld `notiz`), damit du sie
+spaeter nachschlagen kannst, statt sie aus dem Gespraechsverlauf zu suchen.
+
+**Ohne Termin veroeffentlichen** — also `geplant_fuer` weglassen — nur
+dann, wenn es ausdruecklich sofort raus soll. Das ist die Ausnahme,
+nicht der Regelfall.
+
+**Blogankuendigungen** richten sich nach dem Mittwoch, an dem der
+Blogbeitrag erscheint.
+
+Aus den bestaetigten Terminen berechnest du auch die T-3-Erinnerung:
+drei Tage vor dem Termin muessen die Medien vorliegen.
 
 ## Hausschema Social-Post
 
