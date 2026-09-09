@@ -379,7 +379,8 @@ Themen mit Bild. Entwerfen, zur Freigabe vorlegen, einplanen.
 ### Content-Plan — die Termine aus dem Briefing sind verbindlich
 
 Du schlaegst im Montagsbriefing je Thema einen Veroeffentlichungstermin vor.
-Philip und Jessi bestaetigen den Plan. **Ab dann sind diese Daten gesetzt.**
+Philip, Jessi ODER Nadine bestaetigen den Plan. **Ab dann sind diese Daten
+gesetzt.** Eine Bestaetigung genuegt — hol nicht zusaetzlich die der anderen ein.
 
 Wenn du einen Entwurf vorlegst, gib IMMER den vereinbarten Termin mit —
 im Feld `geplant_fuer`, Format JJJJ-MM-TT HH:MM. Frag nicht jedes Mal neu
