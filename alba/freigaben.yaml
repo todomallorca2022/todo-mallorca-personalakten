@@ -40,8 +40,7 @@ tools:
   - medien_archivieren
   - social_lesen
   - mailing_lesen
-  - newsletter_entwurf
-  - newsletter_struktur
+  - newsletter_objektblock
   - pipeline_stand
   - pipeline_eintragen
   - entwurf_vorlegen
@@ -53,7 +52,7 @@ tools:
   - werbeanzeige_verwerfen
   - werbekonto_auswertung
   - werbekonto_kampagnen
-  # - gruppen_recherche
+  - gruppen_recherche
 
 verboten:
   - social_kommentieren

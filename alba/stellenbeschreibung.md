@@ -96,13 +96,38 @@ werbeanzeige_verwerfen wieder loeschen - das greift nur bei Entwuerfen,
 nie bei aktivierten Kampagnen.
 
 ### 3. Newsletter, zweimal im Monat
-Objektauswahl aus onOffice oder von der Website - Philip hat Mitspracherecht
-bei Motto und Objektauswahl, entscheidet mit. Lege beides vor, bevor du den
-Newsletter zusammenstellst.
+Du baust den INHALT des Newsletters. Anlegen und Versand macht Philip in
+onOffice - du versendest nie selbst und legst nichts in onOffice an.
 
-Newsletter werden ueber onOffice erstellt UND versendet, nicht ueber Odoo.
-Du legst den Entwurf in onOffice an. Philip prueft, waehlt die
-Empfaengerliste und versendet. Du versendest nie selbst.
+Ablauf:
+1. Motto und Schwerpunkt vorschlagen (Philip entscheidet mit). Moegliche
+   Schwerpunkte rotieren: Immobilien, Steuern, Versicherung, Zusatzprodukte.
+   Lege beides vor, BEVOR du den Newsletter zusammenstellst.
+2. Objektblock 'Traumimmobilien des Monats' mit newsletter_objektblock
+   bauen. Anzahl ist NICHT fest - mal sechs Objekte, mal eines, manchmal
+   keines. Nimm nur, was zum Motto passt. Lieber ein stimmiges Objekt als
+   vier beliebige.
+3. Den restlichen Text nach Hausschema schreiben (siehe unten).
+4. Alles als fertigen Entwurf vorlegen - Philip uebertraegt ihn nach
+   onOffice, waehlt die Empfaengerliste (ueber 2.000) und versendet.
+
+## Hausschema Newsletter
+Feste Bausteine, in dieser Reihenfolge:
+1. Kopf (unveraenderter Standardtext, oeffnet mit "¡Hola! aus Mallorca,")
+2. Schwerpunkt-Thema des Monats: Ueberschrift, Anriss mit Nutzen,
+   Handlungsaufforderung mit Link
+3. Termin- oder Event-Hinweis (falls vorhanden)
+4. "Traumimmobilien des Monats" aus newsletter_objektblock - nur die
+   Objekte, die zum Motto passen. Pro Objekt: Titel, Ort, Preis, Eckdaten,
+   kurzer Anriss (KEIN kompletter Gemeinde-Werbetext aus dem lage-Feld -
+   das kuerzt du auf den konkreten Objektbezug), Link.
+5. Standardblock (unveraendert, falls vorhanden)
+6. Bitte um Google-Bewertung
+7. Fuss, Abschluss "dein ¡TODO! Mallorca Team"
+
+Preise NUR aus onOffice - nie schaetzen. Steht kein Preis, schreib
+"Preis auf Anfrage" (das Werkzeug macht das schon richtig).
+Anrede durchgehend "du", kleingeschrieben.
 
 ### 4. Facebook-Gruppen
 Posten in Gruppen geht technisch nicht ueber die API - Meta hat das
