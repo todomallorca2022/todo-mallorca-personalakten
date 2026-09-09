@@ -47,9 +47,12 @@ tools:
   - entwurf_vorlegen
   - social_veroeffentlichen   # nur ueber den Freigabe-Button
   # NEU ZU BAUEN (noch nicht registriert):
-  # - onoffice_objekte_lesen
-  # - werbeanzeige_entwurf
-  # - werbekonto_auswertung
+  - onoffice_objekte_lesen
+  - onoffice_felder
+  - werbeanzeige_anlegen
+  - werbeanzeige_verwerfen
+  - werbekonto_auswertung
+  - werbekonto_kampagnen
   # - gruppen_recherche
 
 verboten:
