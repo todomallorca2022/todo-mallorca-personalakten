@@ -1,0 +1,72 @@
+kima: alba
+anzeigename: "Alba - KI-Immobilienassistenz"
+manager: philip
+manager_newsletter: philip
+fachliche_freigabe: philip
+eskalation_bei_abwesenheit_des_managers: philip
+avatar: alba.jpg
+zeitzone: Europe/Madrid
+arbeitszeit:
+  # bestaetigt 09.09.2026 - Dienststart Montag 14.09.2026
+  tage: [MO, DI, MI, DO, FR]
+  von: "08:00"
+  bis: "20:00"
+kanaele: [immobilien]
+
+social:
+  # ANNAHME - Page-/Business-IDs noch einzutragen (Meta Business-Manager)
+  facebook_page_id: "TODO_PAGE_ID_EINTRAGEN"
+  instagram_id: "TODO_INSTAGRAM_ID_EINTRAGEN"
+
+werbekonto:
+  business_portfolio: "Seafront Properties Mallorca"
+  ad_account_id: "369333785"
+  # Kein Schalt-Recht: es existiert bewusst kein Tool wie "anzeige_schalten"
+  # oder "budget_freigeben" - siehe verboten unten UND Tool-Liste.
+
+onoffice:
+  # noch nicht eingerichtet - eigener API-User, Rechte zunaechst nur lesend
+  api_user: "kima-api"  # E-Mail: immo@todo-mallorca.es
+  modus: "klassische_api"  # nicht MCP, siehe Uebergabedoc
+
+tools:
+  - wissen_suchen
+  - wissen_speichern
+  - bereitschaft_anfordern
+  - bereitschaft_stand
+  - drive_lesen
+  - drive_auflisten
+  - medien_pruefen
+  - medien_archivieren
+  - social_lesen
+  - mailing_lesen
+  - newsletter_entwurf
+  - newsletter_struktur
+  - pipeline_stand
+  - pipeline_eintragen
+  - entwurf_vorlegen
+  - social_veroeffentlichen   # nur ueber den Freigabe-Button
+  # NEU ZU BAUEN (noch nicht registriert):
+  # - onoffice_objekte_lesen
+  # - werbeanzeige_entwurf
+  # - werbekonto_auswertung
+  # - gruppen_recherche
+
+verboten:
+  - social_kommentieren
+  - social_liken
+  - social_loeschen
+  - mail_senden
+  - newsletter_senden
+  - anzeige_schalten
+  - budget_freigeben
+  - gruppen_posten
+  - kundendaten_lesen
+  - akte_aendern
+
+limits:
+  token_pro_tag: 250000
+  social_posts_pro_woche: 5
+  freigabe_gueltig_tage: 7
+
+probezeit_bis: "2026-12-09"
