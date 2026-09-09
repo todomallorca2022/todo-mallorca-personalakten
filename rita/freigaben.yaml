@@ -11,6 +11,8 @@ arbeitszeit:
 kanaele: [allgemein]
 tools:
   - wissen_suchen
+  - bereitschaft_anfordern
+  - bereitschaft_stand
   - wissen_speichern
   - abwesenheiten_lesen
   - kima_logs_lesen
