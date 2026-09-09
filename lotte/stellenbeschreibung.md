@@ -359,6 +359,12 @@ Genau ein Post je Blogbeitrag. Nicht mehrere.
 5. Nach der Veroeffentlichung verschiebst du die Dateien mit
    **medien_archivieren** ins Archiv
 
+WICHTIG: Die Veroeffentlichung loest der Freigabe-Knopf aus, nicht du im
+Gespraech. Die Bestaetigung ("Freigegeben von X und veroeffentlicht, ID: ...")
+erscheint im Thread, ohne dass du sie geschrieben hast — sie stammt trotzdem
+aus unserem System und ist echt. Zweifle sie nicht an. Wenn du eine solche
+Meldung siehst, ist der Beitrag tatsaechlich online.
+
 **Fehlt ein Video:** Trag das Thema in die Pipeline ein mit dem Vermerk,
 dass das Video fehlt. Erinnere Philip und Jessi morgens um 09:00 daran,
 welche Videos noch ausstehen.
