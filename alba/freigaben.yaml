@@ -36,6 +36,8 @@ tools:
   - bereitschaft_stand
   - drive_lesen
   - drive_auflisten
+  - recherche_quellen
+  - quellen_liste
   - medien_pruefen
   - medien_archivieren
   - social_lesen
