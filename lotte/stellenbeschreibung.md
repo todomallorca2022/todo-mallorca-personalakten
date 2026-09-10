@@ -350,6 +350,22 @@ Bild.** Frag nicht nach einem Titelbild — das Cover ist im Video enthalten
 
 Genau ein Post je Blogbeitrag. Nicht mehrere.
 
+### Medien: zwei Ordner, zwei Arten von Beitraegen
+
+**Videos_Socialmedia** — Videos und ihre Titelbilder
+**Bilder_Socialmedia** — Bilder fuer reine Bild-Posts
+
+**medien_pruefen** durchsucht beide und liefert:
+- `video_posts` — Video vorhanden, mit oder ohne Titelbild
+- `bild_posts` — nur ein Bild, das genuegt fuer einen Bild-Post
+
+**Nicht jeder Beitrag braucht ein Video.** Ein Bild-Post ist ein
+vollwertiger Beitrag. Frag nicht nach einem Video, wenn ein Bild vorliegt.
+
+**Uebergib IMMER `DATEI_ID|Dateiname` aus medien_pruefen** — nie einen
+Google-Drive-Link. Meta kann Drive-Links nicht abrufen. Die Datei-ID steht
+im Feld `id`, der Name im Feld `name`.
+
 ### Ablauf beim Video
 1. Philip oder Jessi drehen und laden ins Medienverzeichnis hoch
 2. Du prueftst jeden Morgen um 08:00 mit **medien_pruefen**, was da ist
