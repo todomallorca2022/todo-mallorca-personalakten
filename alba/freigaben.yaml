@@ -40,6 +40,18 @@ tools:
   - quellen_liste
   - objekt_suche
   - suchkunden
+  - suchkunde_anlegen
+  - suchkunde_aktualisieren
+  - suchkunde_notiz
+  - suchkunde_lesen
+  - suchkunden_liste
+  - treffer_speichern
+  - treffer_liste
+  - treffer_status
+  - treffer_loeschen
+  - fremdobjekt_anlegen
+  - fremdobjekte_liste
+  - fremdobjekt_status
   - fremdobjekte
   - suchkunde_matchen
   - medien_pruefen
