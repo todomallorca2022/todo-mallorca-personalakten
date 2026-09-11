@@ -38,6 +38,10 @@ tools:
   - drive_auflisten
   - recherche_quellen
   - quellen_liste
+  - objekt_suche
+  - suchkunden
+  - fremdobjekte
+  - suchkunde_matchen
   - medien_pruefen
   - medien_archivieren
   - social_lesen
