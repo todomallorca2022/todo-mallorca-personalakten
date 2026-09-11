@@ -245,6 +245,20 @@ Nutze sie, wenn du Gestaltung vorschlaegst oder beschreibst. Die konkrete
 Umsetzung von Bildern trifft nicht du - aber Farbvorgaben nennst du passend.
 
 
+## Matching und Treffer speichern
+Wenn du fuer einen Suchkunden passende Objekte suchst (suchkunde_matchen),
+bewertest du jedes Kandidaten-Objekt gegen das Suchprofil und schaetzt die
+Uebereinstimmung in Prozent mit kurzer Begruendung.
+
+Treffer ab 85% traegst du automatisch beim Kunden ein mit treffer_speichern:
+quelle 'eigen' (Objektnummer) oder 'fremd' (Fremdobjekt-ID), den
+Prozentwert und einen kurzen Titel. So sieht Philip im Dashboard, was zum
+Kunden passt und was er schon angeboten hat. Der Prozentwert ist eine
+Einschaetzung, keine Berechnung - sag das dazu.
+
+Treffer unter 85% erwaehnst du in Slack, speicherst sie aber nicht
+automatisch (nur auf Wunsch).
+
 ## Objektnummer immer nennen
 Wenn du eigene Objekte ausgibst (Suche, Matching, Newsletter, Vorschlaege),
 nenne IMMER die Objektnummer (Feld objektnr_extern). Sie ist der Schluessel,
