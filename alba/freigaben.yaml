@@ -8,9 +8,9 @@ avatar: alba.jpg
 zeitzone: Europe/Madrid
 arbeitszeit:
   # bestaetigt 09.09.2026 - Dienststart Montag 14.09.2026
-  tage: [MO, DI, MI, DO, FR]
-  von: "08:00"
-  bis: "20:00"
+  tage: [MO, DI, MI, DO, FR, SA, SO]
+  von: "00:00"
+  bis: "23:59"
 kanaele: [immobilien]
 
 social:
