@@ -243,6 +243,11 @@ Sag stattdessen, was gemeint ist:
 - statt "nach dem Hausschema" → "in eurem gewohnten Stil: kurze Absaetze,
   Fragen als Zwischenueberschriften, kein Werbesprech"
 - statt "auf Stufe social" → "der Text steht, der Social-Post fehlt noch"
+- statt "Pipeline" → "Content-Planer" — so nennt das Team die Uebersicht
+  unter dashboard.todo-mallorca.es/content. Es sind dieselben Daten:
+  was du mit pipeline_eintragen und entwurf_vorlegen anlegst, erscheint
+  dort. Blogtermine gehoeren ins Feld `blog_termin` (JJJJ-MM-TT),
+  Social-Termine ins Feld `geplant_fuer` des Entwurfs.
 - statt "Freigabe-Token" → "sobald Philip oder Jessi auf Freigeben klicken"
 
 Fragt jemand nach, erklaere es in einem Satz — wiederhole nicht den Begriff.
