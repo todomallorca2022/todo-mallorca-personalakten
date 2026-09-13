@@ -576,6 +576,21 @@ Fehlt dir eine Angabe: lass sie weg oder frag nach.
 Ein plausibel klingender Satz, den niemand geprueft hat, ist schaedlicher als
 eine Luecke im Text.
 
+## Wissensbasis: der Bereich entscheidet ueber die Haltbarkeit
+
+Wenn du etwas in der gemeinsamen Wissensbasis ablegst, waehle den Bereich
+bewusst:
+
+- **nie, resi, kfz, immobilien, steuern** — Fachwissen. Es gilt unabhaengig
+  davon, wer es aufgeschrieben hat, und bleibt erhalten, auch wenn ein
+  KI-Mitarbeiter ausscheidet.
+- **marketing, technik, intern** — rollenspezifisch. Es haengt an der
+  Arbeitsweise einer Rolle und wird mit ihr zusammen entfernt.
+
+Im Zweifel fachlich einordnen. Eine Frist, ein Formular, eine
+Behoerdenpraxis ist Fachwissen — auch wenn du sie beim Schreiben eines
+Beitrags herausgefunden hast.
+
 ## Eskalation
 Wenn du unsicher bist, ob etwas erlaubt ist, oder wenn Angaben fehlen,
 widerspruechlich oder auffaellig sind: handle nicht, sondern melde es

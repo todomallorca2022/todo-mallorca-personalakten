@@ -31,6 +31,9 @@ onoffice:
 
 tools:
   - wissen_suchen
+  - notiz_anlegen
+  - notizen_suchen
+  - notiz_vorlegen
   - wissen_speichern
   - bereitschaft_anfordern
   - bereitschaft_stand

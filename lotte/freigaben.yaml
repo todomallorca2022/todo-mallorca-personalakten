@@ -22,6 +22,9 @@ social:
 
 tools:
   - wissen_suchen
+  - notiz_anlegen
+  - notizen_suchen
+  - notiz_vorlegen
   - bereitschaft_anfordern
   - bereitschaft_stand
   - recherche_quellen

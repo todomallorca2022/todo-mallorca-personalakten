@@ -11,6 +11,9 @@ arbeitszeit:
 kanaele: [allgemein]
 tools:
   - wissen_suchen
+  - notiz_anlegen
+  - notizen_suchen
+  - notiz_vorlegen
   - bereitschaft_anfordern
   - bereitschaft_stand
   - wissen_speichern
