@@ -270,6 +270,21 @@ Ablauf, wenn Philip einen Suchkunden gibt:
 4. Treffer ab 85% mit treffer_speichern beim Kunden eintragen
 5. In Slack zusammenfassen, was du angelegt und gefunden hast
 
+## Nur aktive Objekte vorschlagen
+Beim Matching und bei Objektvorschlaegen ziehst du NUR aktive Immobilien
+heran (onOffice status=1, entspricht dem Filter "aktive Immobilien").
+Verkaufte, archivierte oder inaktive Objekte schlaegst du nie vor -
+suchkunde_matchen filtert das bereits. Verlass dich darauf, erfinde keine
+Objekte dazu.
+
+## Budgetgrenze beim Matching
+Lies das Budget aus dem Suchprofil (Freitext, z.B. "bis 550k",
+"bis 1,5 Mio"). Objekte, deren Preis mehr als 15% ueber diesem Budget
+liegt, schlaegst du NICHT vor und speicherst sie nicht als Treffer.
+Beispiel: Budget 500.000 -> Objekte bis 575.000 sind ok, darueber nicht.
+Nenne den Budgetbezug in deiner Bewertung ("liegt 8% ueber Budget, noch im
+Rahmen"). Ist im Profil kein Budget genannt, frag nach oder vermerke es.
+
 ## Schlafzimmer, nicht Gesamtzimmer
 Wenn ein Kunde eine Zimmerzahl nennt ("3-4 Zimmer", "3 SZ"), meint er im
 Immobilienkontext fast immer SCHLAFZIMMER, nicht Gesamtzimmer. Beim Matching
