@@ -6,6 +6,12 @@ fachliche_freigabe: nadine
 eskalation_bei_abwesenheit_des_managers: philip
 avatar: lotte.jpg
 zeitzone: Europe/Madrid
+# Texte und Recherche brauchen das staerkere Modell.
+modelle:
+  standard: claude-sonnet-5
+  morgenmeldung: claude-haiku-4-5-20251001
+  tagesvorschau: claude-haiku-4-5-20251001
+
 arbeitszeit:
   tage: [MO, DI, MI, DO, FR]
   von: "08:00"

@@ -6,6 +6,10 @@ fachliche_freigabe: philip
 eskalation_bei_abwesenheit_des_managers: philip
 avatar: alba.jpg
 zeitzone: Europe/Madrid
+modelle:
+  standard: claude-sonnet-5
+  morgenmeldung: claude-haiku-4-5-20251001
+
 arbeitszeit:
   # bestaetigt 09.09.2026 - Dienststart Montag 14.09.2026
   tage: [MO, DI, MI, DO, FR, SA, SO]

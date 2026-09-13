@@ -4,6 +4,14 @@ manager: philip
 eskalation_bei_abwesenheit_des_managers: jessi
 avatar: rita.jpg
 zeitzone: Europe/Madrid
+# Modellwahl je Aufgabe. Ritas Meldungen und Listen brauchen kein starkes
+# Modell; E-Mail-Entwuerfe und Beratung schon.
+modelle:
+  standard: claude-sonnet-5
+  tagesmeldung: claude-haiku-4-5-20251001
+  wochenbericht: claude-haiku-4-5-20251001
+  anlass_erinnerung: claude-haiku-4-5-20251001
+
 arbeitszeit:
   tage: [MO, DI, MI, DO, FR]
   von: "08:00"
