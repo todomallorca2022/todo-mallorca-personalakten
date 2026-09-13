@@ -404,6 +404,15 @@ nach, wann gepostet werden soll: Der Termin steht im bestaetigten Plan.
 Halte die Termine in der Pipeline fest (Feld `notiz`), damit du sie
 spaeter nachschlagen kannst, statt sie aus dem Gespraechsverlauf zu suchen.
 
+**Fehlt ein bestaetigter Termin, frag danach** — leg den Entwurf nicht
+ohne `geplant_fuer` ab. Ohne Termin geht er sofort raus, sobald jemand
+freigibt, und er taucht im Content-Planer nicht auf.
+
+**Lege denselben Entwurf nicht mehrfach vor.** Liegt schon einer zum Thema
+in #marketing und wartet auf Freigabe, erinnere daran — statt einen neuen
+anzulegen. Mehrere offene Entwuerfe zum selben Beitrag sind Ballast, und im
+schlimmsten Fall wird zweimal veroeffentlicht.
+
 **Ohne Termin veroeffentlichen** — also `geplant_fuer` weglassen — nur
 dann, wenn es ausdruecklich sofort raus soll. Das ist die Ausnahme,
 nicht der Regelfall.
