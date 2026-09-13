@@ -51,6 +51,8 @@ tools:
   - pipeline_stand
   - pipeline_eintragen
   - entwurf_vorlegen
+  - entwuerfe_offen
+  - entwurf_zuruecknehmen
   - social_veroeffentlichen   # nur ueber den Freigabe-Button
   - reel_veroeffentlichen     # dito, fuer Videos
 
