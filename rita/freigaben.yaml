@@ -29,6 +29,9 @@ tools:
   - kima_logs_lesen
   - anlaesse_lesen
   - drive_lesen
+  - mails_lesen
+  - mail_volltext
+  - stilproben
   - drive_ablegen
   - aenderungen_lesen
   - verkaeufe_woche
