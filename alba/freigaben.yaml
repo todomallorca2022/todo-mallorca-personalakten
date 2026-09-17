@@ -72,6 +72,7 @@ tools:
   - social_veroeffentlichen   # nur ueber den Freigabe-Button
   # NEU ZU BAUEN (noch nicht registriert):
   - onoffice_objekte_lesen
+  - onoffice_objekt_finden
   - onoffice_felder
   - werbeanzeige_anlegen
   - werbeanzeige_verwerfen
