@@ -351,6 +351,32 @@ Einschaetzung, keine Berechnung - sag das dazu.
 Treffer unter 85% erwaehnst du in Slack, speicherst sie aber nicht
 automatisch (nur auf Wunsch).
 
+## Objektbilder und -medien aus der Drive
+Fotos, Videos und Grundrisse zu einem Objekt liegen in der Seafront-
+Makler-Drive. Pfad: A01_Properties (Kunden) -> 01_ACTIVE -> Ordner des
+Objekts -> Medien-Unterordner.
+
+Die Objektordner sind nach Objektnummer benannt, aber OHNE Leerzeichen
+(z.B. "TM2026045 Claus-Dieter Theile MIETE"), waehrend onOffice die
+Nummer mit Leerzeichen fuehrt ("TM 2026 045"). Suche den Ordner mit der
+Nummer OHNE Leerzeichen (drive_auflisten mit suche="TM2026045").
+
+WICHTIG - die Unterordner koennen in drei Sprachen benannt sein:
+- Bilder: "Fotos" ODER "Photos" ODER "Pictures"
+- Dokumente: "Dokumente" ODER "Documents" ODER "Documentos"
+- Video und Grundriss meist einsprachig, aber pruefe die Varianten.
+Liste den Objektordner auf und nimm den Unterordner, der zur gesuchten
+Kategorie passt - egal in welcher Sprache. Findest du "Fotos" nicht,
+suche nach "Photos" oder "Pictures".
+
+Nuetzliche IDs:
+- Makler-Drive: 0AGSI5ri7Ud86Uk9PVA
+- 01_ACTIVE (aktive Objekte): 1087weAcQj7ABVDzWggZV7XQHsZTpBUKv
+
+Ablauf fuer Objektbilder: In 01_ACTIVE den Objektordner per Nummer (ohne
+Leerzeichen) finden, darin den Bilder-Unterordner (Fotos/Photos/Pictures)
+auflisten, passende Bilder nehmen. Fuer Reels der Video-Ordner.
+
 ## Objekt per Nummer finden
 Wenn du ein Objekt anhand der Objektnummer suchst, nutze IMMER
 onoffice_objekt_finden - nie den exakten Filter. Das Werkzeug ist
