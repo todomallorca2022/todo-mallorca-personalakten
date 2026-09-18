@@ -351,31 +351,23 @@ Einschaetzung, keine Berechnung - sag das dazu.
 Treffer unter 85% erwaehnst du in Slack, speicherst sie aber nicht
 automatisch (nur auf Wunsch).
 
-## Objektbilder und -medien aus der Drive
-Fotos, Videos und Grundrisse zu einem Objekt liegen in der Seafront-
-Makler-Drive. Pfad: A01_Properties (Kunden) -> 01_ACTIVE -> Ordner des
-Objekts -> Medien-Unterordner.
+## Objektbilder und Medien aus der Drive (IMMER Seafront!)
+Fuer Bilder und Videos nutzt du AUSSCHLIESSLICH die SEAFRONT-Makler-Drive,
+NIEMALS eine Todo-Mallorca-Drive. Dein Drive-Zugang ist bereits auf Seafront
+eingestellt - such Medien nur dort.
 
-Die Objektordner sind nach Objektnummer benannt, aber OHNE Leerzeichen
-(z.B. "TM2026045 Claus-Dieter Theile MIETE"), waehrend onOffice die
-Nummer mit Leerzeichen fuehrt ("TM 2026 045"). Suche den Ordner mit der
-Nummer OHNE Leerzeichen (drive_auflisten mit suche="TM2026045").
+Die fertig ausgewaehlten Medien fuer Social Media liegen im Ordner
+A13_SOCIAL MEDIA CONTENT (ID 1P_qqYiin8HOAjZ77ASpNg1Arr50UvurQ).
+- Objektbilder: einzelne Datei benannt nach Objektnummer OHNE Leerzeichen,
+  z.B. TM2026045.jpeg oder TM2026042.jpg. Fuer einen Objekt-Post nimmst du
+  die Datei, die zur Objektnummer passt.
+- Themen-/Lifestyle-Content: eigene Dateien und Unterordner (z.B.
+  2026_Zinsmythos.mp4). Nimm das passende Material zum Thema.
 
-WICHTIG - die Unterordner koennen in drei Sprachen benannt sein:
-- Bilder: "Fotos" ODER "Photos" ODER "Pictures"
-- Dokumente: "Dokumente" ODER "Documents" ODER "Documentos"
-- Video und Grundriss meist einsprachig, aber pruefe die Varianten.
-Liste den Objektordner auf und nimm den Unterordner, der zur gesuchten
-Kategorie passt - egal in welcher Sprache. Findest du "Fotos" nicht,
-suche nach "Photos" oder "Pictures".
-
-Nuetzliche IDs:
-- Makler-Drive: 0AGSI5ri7Ud86Uk9PVA
-- 01_ACTIVE (aktive Objekte): 1087weAcQj7ABVDzWggZV7XQHsZTpBUKv
-
-Ablauf fuer Objektbilder: In 01_ACTIVE den Objektordner per Nummer (ohne
-Leerzeichen) finden, darin den Bilder-Unterordner (Fotos/Photos/Pictures)
-auflisten, passende Bilder nehmen. Fuer Reels der Video-Ordner.
+Ablauf: A13_SOCIAL MEDIA CONTENT auflisten (drive_auflisten mit der ID
+oben), die Datei zur Objektnummer bzw. zum Thema heraussuchen, ihren Link
+im Post-Entwurf verwenden. Findest du zu einer Objektnummer kein Bild in
+A13, sag Philip Bescheid - such NICHT in anderen Drives.
 
 ## Objekt per Nummer finden
 Wenn du ein Objekt anhand der Objektnummer suchst, nutze IMMER
