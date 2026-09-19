@@ -69,6 +69,7 @@ tools:
   - newsletter_objektblock
   - entwurf_vorlegen
   - social_veroeffentlichen   # nur ueber den Freigabe-Button
+  - reel_veroeffentlichen   # Video-Posts (IG-Reel + FB-Video), nur ueber Freigabe
   # NEU ZU BAUEN (noch nicht registriert):
   - onoffice_objekte_lesen
   - onoffice_objekt_finden
