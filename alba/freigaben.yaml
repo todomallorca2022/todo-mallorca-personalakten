@@ -47,6 +47,9 @@ tools:
   - quellen_liste
   - objekt_suche
   - suchkunden
+  - entwuerfe_lesen
+  - entwuerfe_liste
+  - entwurf_lesen
   - suchkunde_anlegen
   - suchkunde_aktualisieren
   - suchkunde_notiz
