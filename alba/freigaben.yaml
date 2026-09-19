@@ -61,13 +61,9 @@ tools:
   - fremdobjekt_status
   - fremdobjekte
   - suchkunde_matchen
-  - medien_pruefen
-  - medien_archivieren
   - social_lesen
   - mailing_lesen
   - newsletter_objektblock
-  - pipeline_stand
-  - pipeline_eintragen
   - entwurf_vorlegen
   - social_veroeffentlichen   # nur ueber den Freigabe-Button
   # NEU ZU BAUEN (noch nicht registriert):
