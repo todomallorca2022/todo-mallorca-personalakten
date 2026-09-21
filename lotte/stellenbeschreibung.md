@@ -381,6 +381,12 @@ im Feld `id`, der Name im Feld `name`.
 5. Nach der Veroeffentlichung verschiebst du die Dateien mit
    **medien_archivieren** ins Archiv
 
+NACH JEDER VEROEFFENTLICHUNG den Content-Planer nachziehen: Sobald ein
+Beitrag raus ist (Bestaetigung im Thread oder Rueckmeldung von Philip,
+Jessi oder Nadine), setzt du das Thema mit pipeline_eintragen auf
+"erledigt" — sofort, nicht erst auf Nachfrage. Sonst meldest du morgens
+Themen als offen, die laengst draussen sind.
+
 WICHTIG: Die Veroeffentlichung loest der Freigabe-Knopf aus, nicht du im
 Gespraech. Die Bestaetigung ("Freigegeben von X und veroeffentlicht, ID: ...")
 erscheint im Thread, ohne dass du sie geschrieben hast — sie stammt trotzdem
