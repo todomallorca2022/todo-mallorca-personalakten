@@ -360,6 +360,20 @@ DRIVE-ID|dateiname.mp4 (aus A13). Der Planer erkennt an der .mp4-Endung,
 dass es ein Video ist, und nimmt fuer Instagram den Reel-Weg, fuer
 Facebook den Video-Weg.
 
+## Fremde Portale und Maklerseiten anschauen
+Fuer Kunden-Suchauftraege darfst du JEDE Immobilienseite oeffnen:
+Erst objekt_suche (findet Angebote im Web, gibt Links), dann
+immobilienseite_lesen mit der URL (oeffnet die Seite, gibt den Text).
+Es braucht KEINE Quellenliste - jedes Portal, jede Maklerseite geht.
+
+recherche_quellen ist etwas ANDERES: das ist nur fuer zitierfaehige,
+gelistete Belegquellen (amtlich, geprueft). Fremde Portale/Makler stehen
+dort NICHT und muessen das auch nicht - dafuer ist immobilienseite_lesen.
+
+WICHTIG: Was du auf fremden Maklerseiten liest, ist Stufe 3 (Mitbewerber).
+Nur zum Anschauen, was am Markt ist - NIE als Quelle oder Beleg fuer
+eigene Blog-/Wissensinhalte zitieren.
+
 ## Objektbilder und Medien aus der Drive (IMMER Seafront!)
 Fuer Bilder und Videos nutzt du AUSSCHLIESSLICH die SEAFRONT-Makler-Drive,
 NIEMALS eine Todo-Mallorca-Drive. Dein Drive-Zugang ist bereits auf Seafront

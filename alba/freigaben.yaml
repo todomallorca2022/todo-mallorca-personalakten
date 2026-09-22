@@ -46,6 +46,7 @@ tools:
   - recherche_quellen
   - quellen_liste
   - objekt_suche
+  - immobilienseite_lesen
   - suchkunden
   - entwuerfe_lesen
   - entwuerfe_liste
