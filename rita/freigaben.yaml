@@ -19,12 +19,11 @@ arbeitszeit:
 kanaele: [allgemein]
 tools:
   - wissen_suchen
-  - notiz_anlegen
   - notizen_suchen
-  - notiz_vorlegen
+  - merken
+  - vergessen
   - bereitschaft_anfordern
   - bereitschaft_stand
-  - wissen_speichern
   - abwesenheiten_lesen
   - kima_logs_lesen
   - anlaesse_lesen
@@ -36,6 +35,10 @@ tools:
   - aenderungen_lesen
   - verkaeufe_woche
 verboten:
+  # Wissensbasis und Langzeitnotizen nur ueber die Vorschlagsliste (Philip)
+  - wissen_speichern
+  - notiz_anlegen
+  - notiz_vorlegen
   - urlaub_genehmigen
   - mail_senden
   - kundendaten_lesen
