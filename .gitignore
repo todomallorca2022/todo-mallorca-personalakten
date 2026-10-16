@@ -1,3 +1,10 @@
 *.jpg
 *.png
 .DS_Store
+# Sicherungskopien (datei.bak_<grund>, datei.bak-<datum>, datei.orig, Editor)
+*.bak
+*.bak_*
+*.bak-*
+*.orig
+*~
+*.swp
