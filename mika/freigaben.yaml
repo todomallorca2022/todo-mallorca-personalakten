@@ -1,0 +1,42 @@
+kima: mika
+anzeigename: "Mika · KI-Fahrzeugassistenz"
+manager: jessi
+eskalation_bei_abwesenheit_des_managers: philip
+avatar: mika.jpg
+zeitzone: Europe/Madrid
+
+modelle:
+  standard: claude-sonnet-5
+
+arbeitszeit:
+  tage: [MO, DI, MI, DO, FR]
+  von: "08:00"
+  bis: "20:00"
+kanaele: [kfz]
+
+tools:
+  - wissen_suchen
+  - notizen_suchen
+  - merken
+  - vergessen
+  - bereitschaft_anfordern
+  - bereitschaft_stand
+  # TODO: kfz_vorgaenge_lesen (Odoo, lesend) - erst eintragen, wenn gebaut
+  # und in agent.py registriert
+
+verboten:
+  # Wissensbasis nur ueber die Vorschlagsliste
+  - wissen_speichern
+  - notiz_anlegen
+  - notiz_vorlegen
+  - mail_senden
+  - akte_aendern
+  - angebot_erstellen
+  - angebot_senden
+  - akte_eroeffnen
+  - status_aendern
+
+limits:
+  token_pro_tag: 150000
+
+probezeit_bis: "2027-01-31"
