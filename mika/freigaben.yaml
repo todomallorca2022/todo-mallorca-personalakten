@@ -21,8 +21,7 @@ tools:
   - vergessen
   - bereitschaft_anfordern
   - bereitschaft_stand
-  # TODO: kfz_vorgaenge_lesen (Odoo, lesend) - erst eintragen, wenn gebaut
-  # und in agent.py registriert
+  - kfz_vorgaenge_lesen
 
 verboten:
   # Wissensbasis nur ueber die Vorschlagsliste
