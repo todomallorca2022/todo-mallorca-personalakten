@@ -25,3 +25,8 @@
 - Probezeit-Ende (bis 2027-01-31) bei echtem Start pruefen
 - Verarbeitungsverzeichnis: Kfz-Kundendaten im KIMA-Zugriff ergaenzen
 - Schattenbetrieb drei Wochen vor eigenstaendigem Betrieb
+
+## 28.10.2026
+- Handbuch Kfz v1 (24.08.2026) in wissen.db importiert: 34 Eintraege, Bereich kfz, bestaetigt von Philip. Backup wissen.db.bak_handbuch.
+- Trockenlauf Faelle 6, 8, 10 bestanden.
+- Offen: notizen_suchen-Rechtefehler, #kfz privat stellen, Avatar, Schattenbetrieb.
