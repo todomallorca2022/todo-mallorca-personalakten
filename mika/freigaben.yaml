@@ -4,6 +4,7 @@ manager: jessi
 eskalation_bei_abwesenheit_des_managers: philip
 avatar: mika.jpg
 zeitzone: Europe/Madrid
+anhaenge: true
 
 modelle:
   standard: claude-sonnet-5
