@@ -23,6 +23,7 @@ tools:
   - bereitschaft_anfordern
   - bereitschaft_stand
   - kfz_vorgaenge_lesen
+  - kfz_akte_pruefen
 
 verboten:
   # Wissensbasis nur ueber die Vorschlagsliste
