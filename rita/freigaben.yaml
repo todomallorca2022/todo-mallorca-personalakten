@@ -55,3 +55,4 @@ ausnahmen:
 limits:
   token_pro_tag: 150000
 probezeit_bis: "2026-10-31"
+entfristet: true
