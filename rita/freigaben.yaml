@@ -32,7 +32,6 @@ tools:
   - mail_volltext
   - stilproben
   - drive_ablegen
-  - aenderungen_lesen
   - verkaeufe_woche
   # Kundenkontakt fuer Philips WhatsApp (nur lesen, nur Kontaktfelder)
   - kunde_kontakt_suchen
