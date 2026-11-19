@@ -34,6 +34,9 @@ tools:
   - drive_ablegen
   - aenderungen_lesen
   - verkaeufe_woche
+  # Kundenkontakt fuer Philips WhatsApp (nur lesen, nur Kontaktfelder)
+  - kunde_kontakt_suchen
+  - whatsapp_link
 verboten:
   # Wissensbasis und Langzeitnotizen nur ueber die Vorschlagsliste (Philip)
   - wissen_speichern
@@ -42,7 +45,13 @@ verboten:
   - urlaub_genehmigen
   - mail_senden
   - kundendaten_lesen
+  # Ausnahme: Kontaktdaten (Name, Ort, Telefon, E-Mail) ausschliesslich ueber
+  # kunde_kontakt_suchen / whatsapp_link lesbar; die vollstaendige Kundenakte bleibt gesperrt.
   - akte_aendern
+ausnahmen:
+  kundendaten_lesen: >-
+    Kontaktdaten (Name, Ort, Telefon, E-Mail) ausschliesslich ueber
+    kunde_kontakt_suchen / whatsapp_link lesbar; die vollstaendige Kundenakte bleibt gesperrt.
 limits:
   token_pro_tag: 150000
 probezeit_bis: "2026-10-31"
