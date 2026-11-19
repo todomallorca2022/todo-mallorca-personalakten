@@ -36,6 +36,11 @@ tools:
   # Kundenkontakt fuer Philips WhatsApp (nur lesen, nur Kontaktfelder)
   - kunde_kontakt_suchen
   - whatsapp_link
+  # Erinnerungen fuer Philip und Jessi (Zustellung per Slack-DM, auch ausserhalb der Arbeitszeit)
+  - erinnerung_anlegen
+  - erinnerungen_liste
+  - erinnerung_aendern
+  - erinnerung_beenden
 verboten:
   # Wissensbasis und Langzeitnotizen nur ueber die Vorschlagsliste (Philip)
   - wissen_speichern
