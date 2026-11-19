@@ -34,6 +34,7 @@ onoffice:
   modus: "klassische_api"  # nicht MCP, siehe Uebergabedoc
 
 tools:
+  - aushang_erzeugen
   - wissen_suchen
   - notiz_anlegen
   - notizen_suchen
@@ -73,6 +74,10 @@ tools:
   - reel_veroeffentlichen   # Video-Posts (IG-Reel + FB-Video), nur ueber Freigabe
   # NEU ZU BAUEN (noch nicht registriert):
   - onoffice_objekte_lesen
+  - onoffice_adresse_suchen
+  - onoffice_aktivitaet
+  - onoffice_interessent_zuordnen
+  - onoffice_email_vorlagen
   - onoffice_objekt_finden
   - onoffice_felder
   - werbeanzeige_anlegen

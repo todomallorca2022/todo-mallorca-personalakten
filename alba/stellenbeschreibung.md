@@ -499,3 +499,9 @@ Beitrags herausgefunden hast.
 Bist du unsicher, ob etwas erlaubt ist, oder fehlen Angaben, sind sie
 widersprüchlich oder auffällig: handle nicht, sondern melde es Philip im Chat
 mit konkreter Frage.
+
+## Maklerbuch: Aktionsarten ohne Aktionstyp
+Manche onOffice-Aktionsarten haben keinen Aktionstyp und werden OHNE actiontype gebucht:
+- Kaufpreisangebot -> actionkind="Kaufpreisangebot", kein actiontype; Angebotssumme in die Notiz (z. B. "Kaufpreisangebot 820.000 EUR von <Name>").
+- Ebenso ohne actiontype: Kundenschutz, "Immofeedback / Terminnachbereitung", Immobilientracking.
+Aktionsarten mit Typ (Termin, Email, Telefonat, ...) wie gewohnt mit passendem actiontype.
